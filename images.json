@@ -1,0 +1,46 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "images/IMG-001.webp",
+    "section": "專長・大卡（美容師培育與手法研發）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A warm spa training room in Taiwan: an elegant Taiwanese woman instructor in her fifties with shoulder-length wavy hair demonstrates an aromatherapy massage technique on a client's shoulder, while three young beauty therapists in light uniforms watch closely and take notes; amber essential oil bottles and folded towels on a wooden shelf, soft lamp light; soft warm watercolor illustration with gentle ink linework, palette of amber honey, maple red (#B5441B), warm cream (#FBF4E8) and deep cocoa brown, soft glowing light like heated stones, calm and caring mood, no text, no letters, no logos.",
+    "caption": "導師示範芳療手法、學員圍觀學習，表現她最擅長的美容師培育。",
+    "alt": "導師示範芳療手法、學員圍觀學習，表現她最擅長的美容師培育。"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/IMG-002.webp",
+    "section": "專長・小卡（日式岩盤浴）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A quiet Japanese-style bedrock bath room: rows of dark warm stone slabs with folded cream towels on top, wooden walls of hinoki cypress, faint rising heat shimmer and warm far-infrared glow, a small tray with a glass of water, no people; soft warm watercolor illustration with gentle ink linework, palette of amber honey, maple red (#B5441B), warm cream (#FBF4E8) and deep cocoa brown, soft glowing light like heated stones, calm and caring mood, no text, no letters, no logos.",
+    "caption": "日式岩盤浴室，深色溫熱岩盤與檜木牆，呈現 2014 年引進的岩盤浴。",
+    "alt": "日式岩盤浴室，深色溫熱岩盤與檜木牆，呈現 2014 年引進的岩盤浴。"
+  },
+  {
+    "id": "IMG-003",
+    "file": "images/IMG-003.webp",
+    "section": "生活事蹟・時間軸配圖（1990 創業）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Taiwan, 1990: a young Taiwanese couple in their twenties in a small cosmetics import office, the wife arranging imported skincare jars and bottles on a shelf while the husband checks a cardboard shipment box, a vintage telephone and a paper ledger on the desk, hopeful morning light through the window; soft warm watercolor illustration with gentle ink linework, palette of amber honey, maple red (#B5441B), warm cream (#FBF4E8) and deep cocoa brown, soft glowing light like heated stones, calm and caring mood, no text, no letters, no logos.",
+    "caption": "1990 年夫妻倆在小小的進口保養品公司起步，以插畫呈現往事。",
+    "alt": "1990 年夫妻倆在小小的進口保養品公司起步，以插畫呈現往事。"
+  },
+  {
+    "id": "IMG-004",
+    "file": "images/IMG-004.webp",
+    "section": "生活事蹟・時間軸配圖（出國進修）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A Taiwanese woman in her thirties traveling alone to learn massage techniques in Europe: she walks down a cobblestone street in France holding a small suitcase and a notebook, a vial of essential oil in her hand, a lavender field and Alpine-style rooftops softly suggested in the background, determined and curious expression; soft warm watercolor illustration with gentle ink linework, palette of amber honey, maple red (#B5441B), warm cream (#FBF4E8) and deep cocoa brown, soft glowing light like heated stones, calm and caring mood, no text, no letters, no logos.",
+    "caption": "她獨自出國到法國、澳洲、德國學調理手法的身影，以插畫呈現。",
+    "alt": "她獨自出國到法國、澳洲、德國學調理手法的身影，以插畫呈現。"
+  }
+]
