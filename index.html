@@ -33,6 +33,7 @@ h2{font-size:clamp(36px,4.4vw,54px);font-weight:900}
 h3{font-size:28px;font-weight:700}
 p{margin:0 0 1em}
 .nw{white-space:nowrap}
+.cp{font-family:"Songti SC","PingFang SC","Noto Serif SC",serif}
 .kicker{display:inline-flex;align-items:center;gap:12px;font-size:20px;font-weight:700;letter-spacing:.18em;color:var(--maple)}
 .kicker svg{width:26px;height:26px;fill:var(--maple)}
 section{padding:110px 0}
@@ -518,7 +519,7 @@ body{line-break:strict}.bento>*,.moments>*,.cv>*,.media>*,.story-grid>*,.stone-r
     document.querySelectorAll('.odo').forEach(function(el){io.observe(el)});
   }
 
-  /* ㉑ 中文標題不留孤字 */
+    /* ㉑ 中文標題不留孤字 */
   document.querySelectorAll('h2,h3,.lead,.pos,.slogan em,.quote p,.tl p,.card p,.modes p').forEach(function(el){
     if(el.children.length) return;
     var t=el.textContent.trim(); if(t.length<8) return;
@@ -526,6 +527,15 @@ body{line-break:strict}.bento>*,.moments>*,.cv>*,.media>*,.story-grid>*,.stone-r
     var head=t.slice(0,-n), tail=t.slice(-n);
     el.textContent=head; var s=document.createElement('span'); s.className='nw'; s.textContent=tail; el.appendChild(s);
   });
+
+  /* 句號貼字：繁體字型句號置中會像前面有空格，改用簡體字形（靠左下） */
+  (function(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode.nodeName;return(p==='SCRIPT'||p==='STYLE'||p==='NOSCRIPT'||n.parentNode.classList&&n.parentNode.classList.contains('cp')||n.nodeValue.indexOf('。')<0)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}}),L=[],n;while(n=w.nextNode())L.push(n);
+  L.forEach(function(t){var f=document.createDocumentFragment();t.nodeValue.split('。').forEach(function(x,i,a){if(x)f.appendChild(document.createTextNode(x));if(i<a.length-1){var s=document.createElement('span');s.className='cp';s.lang='zh-CN';s.textContent='。';f.appendChild(s)}});t.parentNode.replaceChild(f,t)})})();
+
+  /* 斷詞：這些詞不准從中間折行（桌機 1919 驗收第二輪） */
+  (function(){var re=/(2020 年|台中北屯|體重管理|勝翔公司|企業家|創新|品牌|專家)/;
+  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode;return(/^(SCRIPT|STYLE|NOSCRIPT)$/.test(p.nodeName)||!re.test(n.nodeValue))?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}}),L=[],n;while(n=w.nextNode())L.push(n);
+  L.forEach(function(t){var f=document.createDocumentFragment();t.nodeValue.split(re).forEach(function(x,i){if(!x)return;if(i%2){var sp=document.createElement('span');sp.className='nw';sp.textContent=x;f.appendChild(sp)}else f.appendChild(document.createTextNode(x))});t.parentNode.replaceChild(f,t)})})();
 
   /* ⑲ 段落導覽圓點＋回到頂端 */
   var secs=[].slice.call(document.querySelectorAll('[data-dot]')).slice(0,6), dots=document.getElementById('dots');
